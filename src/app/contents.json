@@ -58,7 +58,8 @@
         "/sounds/Umbra/Umbra_Sees_Wilson.mp3",
         "/sounds/Umbra/Umbra_Surprise_Beep.mp3",
         "/sounds/Umbra/UmbraWantsUp.mp3",
-        "/sounds/Umbra/UmbraChatting.mp3"
+        "/sounds/Umbra/UmbraChatting.mp3",
+        "/sounds/Umbra/UmbraSnoring.mp3"
       ]
     },
     {
@@ -150,7 +151,8 @@
         "/sounds/Wilson/Wilson_In_The_Carrier.mp3",
         "/sounds/Wilson/WilsonTummyAche.mp3",
         "/sounds/Wilson/WilsonBarking.mp3",
-        "/sounds/Wilson/WilsonLaundryBloop.mp3"
+        "/sounds/Wilson/WilsonLaundryBloop.mp3",
+        "/sounds/Wilson/WilsonSuperHappyPurring.mp3"
       ]
     },
     {
